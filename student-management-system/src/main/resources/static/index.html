@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+</head>
+<body>
+
+    <h1>Student Management System</h1>
+
+    <!-- Name input -->
+    <input type="text" id="name" placeholder="Enter Name">
+
+    <!-- Email input -->
+    <input type="email" id="email" placeholder="Enter Email">
+
+    <!-- Course input -->
+    <input type="text" id="course" placeholder="Enter Course">
+
+    <!-- Phone input -->
+    <input type="text" id="phone" placeholder="Enter Phone">
+
+    <!-- Button -->
+    <button onclick="addStudent()">Add Student</button>
+
+    <hr>
+
+    <h2>Student List</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Course</th>
+                <th>Phone</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentTable">
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
